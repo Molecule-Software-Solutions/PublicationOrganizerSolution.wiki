@@ -1,3 +1,3 @@
 # Welcome to the PublicationOrganizerSolution wiki!
 
-_This Wiki will be the location for all documentation related to the Publication Organizer in the .Net Core and C++(Qt) versions. _
+This Wiki will be the location for all documentation related to the Publication Organizer in the .Net Core and C++(Qt) versions.
