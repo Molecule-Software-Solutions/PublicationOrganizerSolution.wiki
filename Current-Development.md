@@ -11,3 +11,4 @@
 
 ### Completed
 1. The main window and all buttons and styling have been completed. 
+2. Initial creation and connection to the internal database is complete. 
