@@ -7,3 +7,5 @@ This Wiki will be the location for all documentation related to the Publication 
 [Latest Changes](https://github.com/joshman1019/PublicationOrganizerSolution/wiki/Latest-Updates-to-Publication-Organizer)
 
 [Application Use](https://github.com/joshman1019/PublicationOrganizerSolution/wiki/Use)
+
+[Current Development](https://github.com/joshman1019/PublicationOrganizerSolution/wiki/Current-Development)
