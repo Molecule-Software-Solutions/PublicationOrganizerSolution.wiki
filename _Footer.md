@@ -1,2 +1,1 @@
-## Molecule Software Company
-### Joshua H. Santiago - 2020
+Molecule Software Company
